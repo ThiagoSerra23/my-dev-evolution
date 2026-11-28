@@ -1844,3 +1844,6 @@ Histórico cronológico de estudos, práticas e evoluções técnicas.
 
 ### 2026-11-25 18:59
 - Otimização de queries SQL
+
+### 2026-11-28 18:01
+- Configuração de pipeline CI/CD
