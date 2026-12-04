@@ -1853,3 +1853,6 @@ Histórico cronológico de estudos, práticas e evoluções técnicas.
 
 ### 2026-12-04 07:18
 - Estudo de hooks avançados no React
+
+### 2026-12-04 17:44
+- Revisão de SOLID principles
