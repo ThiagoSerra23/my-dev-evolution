@@ -1859,3 +1859,6 @@ Histórico cronológico de estudos, práticas e evoluções técnicas.
 
 ### 2026-12-05 18:41
 - Estudo de hooks avançados no React
+
+### 2026-12-06 18:36
+- Refatoração de pequenos componentes
