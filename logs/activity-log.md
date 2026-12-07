@@ -1862,3 +1862,6 @@ Histórico cronológico de estudos, práticas e evoluções técnicas.
 
 ### 2026-12-06 18:36
 - Refatoração de pequenos componentes
+
+### 2026-12-07 22:32
+- Leitura sobre padrões de projeto em C#
