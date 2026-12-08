@@ -1865,3 +1865,6 @@ Histórico cronológico de estudos, práticas e evoluções técnicas.
 
 ### 2026-12-07 22:32
 - Leitura sobre padrões de projeto em C#
+
+### 2026-12-08 21:10
+- Otimização de queries SQL
