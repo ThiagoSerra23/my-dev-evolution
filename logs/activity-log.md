@@ -1895,3 +1895,6 @@ Histórico cronológico de estudos, práticas e evoluções técnicas.
 
 ### 2026-12-24 16:10
 - Análise de performance no frontend
+
+### 2026-12-24 21:23
+- Estudo de hooks avançados no React
