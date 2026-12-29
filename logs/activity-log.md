@@ -1910,3 +1910,6 @@ Histórico cronológico de estudos, práticas e evoluções técnicas.
 
 ### 2026-12-27 16:51
 - Revisão de conceitos de Clean Architecture
+
+### 2026-12-29 22:38
+- Estudo de hooks avançados no React
