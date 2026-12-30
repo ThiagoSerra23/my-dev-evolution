@@ -1913,3 +1913,6 @@ Histórico cronológico de estudos, práticas e evoluções técnicas.
 
 ### 2026-12-29 22:38
 - Estudo de hooks avançados no React
+
+### 2026-12-30 22:40
+- Otimização de queries SQL
