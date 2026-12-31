@@ -1916,3 +1916,6 @@ Histórico cronológico de estudos, práticas e evoluções técnicas.
 
 ### 2026-12-30 22:40
 - Otimização de queries SQL
+
+### 2026-12-31 22:36
+- Revisão de conceitos de Clean Architecture
